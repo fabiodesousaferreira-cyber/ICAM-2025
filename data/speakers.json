@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "filipe-fernandes",
+    "name": "Prof. Filipe Fernandes",
+    "affiliation": "University of Coimbra",
+    "bio": "Materials scientist focusing on thin films, coatings, and energy materials.",
+    "initials": "FF"
+  },
+  {
+    "slug": "fabio-ferreira",
+    "name": "Prof. Fabio Ferreira",
+    "affiliation": "University of Coimbra",
+    "bio": "Expert in advanced polymers and multifunctional biomaterials.",
+    "initials": "FF"
+  },
+  {
+    "slug": "john-smith",
+    "name": "Prof. John Smith",
+    "affiliation": "MIT",
+    "bio": "Leads research on AI\u2011assisted materials discovery and simulations.",
+    "initials": "JS"
+  }
+]
